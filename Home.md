@@ -5,5 +5,5 @@ If you have a sequence or project you'd like others to know about, please add it
 ## List of external Pulseq projects
 
 | Project/sequence title | Author(s) | Institution | Web link |
-| ---------------------- | --------- | ----------- | ---------| 
-| My project | John Doe | U of SA | N/A |
+| --- | --- | --- | --- | 
+| My project | John Doe | U of SA | https://pulseq.github.io/ |
