@@ -1,5 +1,0 @@
-Welcome to the HarmonizedMRI wiki!
-The primary purpose of this wiki is to allow users like you to post information about their Pulseq project, but feel free to add any content that you think may interest other Pulseq users.
-
-If you have a sequence or project you'd like others to know about, please add it to the table below. Also feel free to create a separate page in this wiki with additional information.
-
